@@ -5,7 +5,7 @@ import { graphql } from 'gatsby'
 import { MDXProvider } from '@mdx-js/react'
 import { MDXRenderer } from 'gatsby-plugin-mdx'
 import { CodeBlock, Example, Footer, Header, Seo, Sidebar, Toc } from './../components/'
-import { CCol, CContainer, CRow } from '../../index'
+import { CCol, CContainer, CRow, CTable } from '../../index'
 import './../styles/styles.scss'
 
 interface ContextProps {
@@ -19,7 +19,7 @@ const components = {
   // eslint-disable-next-line react/display-name
   pre: (props) => <CodeBlock {...props} />,
   // eslint-disable-next-line react/display-name
-  table: (props) => <table {...props} className="table table-striped" />,
+  table: (props) => <CTable responsive {...props} className="table table-striped table-api" />,
   Example,
 }
 
