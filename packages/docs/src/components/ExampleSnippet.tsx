@@ -201,7 +201,6 @@ const ExampleSnippet: FC<ExampleSnippetProps> = ({
           </CTooltip>
         </CNav>
       </div>
-
       {(hasJS || hasTS) && (
         <div className="highlight">
           <Highlight
