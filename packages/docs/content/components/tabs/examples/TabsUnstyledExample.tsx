@@ -3,7 +3,7 @@ import { CTab, CTabContent, CTabList, CTabPanel, CTabs } from '@coreui/react'
 
 export const TabsUnstyledExample = () => {
   return (
-    <CTabs activeItemKey="profile">
+    <CTabs defaultActiveItemKey="profile">
       <CTabList>
         <CTab itemKey="home">Home</CTab>
         <CTab itemKey="profile">Profile</CTab>
